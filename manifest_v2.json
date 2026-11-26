@@ -1,0 +1,32 @@
+{
+  "item": {
+    "id": "game.alex.jokerrevenge",
+    "restype": "quick_app",
+    "name": "Страж ночи",
+    "description": "Платформер из пяти глав. Собирай кристаллы, прыгай по платформам, сражайся с боссами и добирайся до следующей главы на машине. Для игры поверни браслет горизонтально.\n\nA five-chapter platformer with crystals, boss duels and driving sections. Rotate your band to play.\n\nФанатская игра по мотивам комиксов DC о Бэтмене. Портреты нарисовал alexdevep. Игра не связана с DC, Xiaomi, AstroBox или другими производителями устройств.",
+    "preview": [
+      "preview-1.png",
+      "preview-2.png",
+      "preview-3.png",
+      "preview-4.png",
+      "preview-5-attribution.png"
+    ],
+    "icon": "icon.png",
+    "cover": "cover.png",
+    "author": [
+      {
+        "name": "alexdevep",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "0.5.5",
+      "versionCode": 23,
+      "file_name": "game.alex.jokerrevenge.release.0.5.5.rpk"
+    }
+  },
+  "ext": {}
+}
